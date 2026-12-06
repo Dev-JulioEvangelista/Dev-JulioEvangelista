@@ -55,7 +55,7 @@ Sou **Julio Evangelista**, Desenvolvedor Full Stack em São Paulo. Há 3 anos, t
       <sub>Interface · E-commerce</sub>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://julio-evangelista-portfolio.vercel.app/">Liberty App</a></h3>
+      <h3><a href="https://liberty-app-six.vercel.app/">Liberty App</a></h3>
       <p>Um sistema de gestão de biblioteca e um app de ingressos: produtos voltados a fluxos do dia a dia.</p>
       <sub>Dashboard · Aplicação web</sub>
     </td>
